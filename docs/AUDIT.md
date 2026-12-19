@@ -1,0 +1,6 @@
+# Baseline review
+The supplied directory was an unpacked source tree without .git. Reviewed the application, static files, environment template, workflow, documentation, packaging and both test modules. The default 3.15 interpreter lacked pytest. An isolated uv Python 3.13 environment ran the unmodified suite with 4 passes in 11.57 seconds and a Starlette TestClient deprecation warning. Dates in the happy path were fixed to December 2026.
+
+Working paths included Argon2 registration, login, mood consent, five-row aggregation, ranked seeded groups, timeline, simple suggestions, export and deletion. Membership had a write endpoint but no discussion. Discovery was a stored Boolean. No journal beyond a note, assistant, real matching, messaging, reports, notifications, recovery, dark-mode switch, migrations, PostgreSQL driver or browser tests.
+
+Primary risks were a known development signing key, JWTs surviving logout, potential reuse of deleted SQLite IDs, unchecked SQLite cascades, UTC dates, import-time DDL, weak email checking, no abuse controls, inline scripting, missing membership removal, and no independent readiness check. Production Compose still used SQLite. CI ran only pytest. These observations describe the input version.

@@ -1,0 +1,16 @@
+# Evaluation privacy notice
+
+This prototype is for adults who self-attest they are 18 or older. No identity verification runs. Use fictional information. A real operator must identify itself and provide support, rights and grievance contacts before collecting real data.
+
+* Email and password hash authenticate the account. Name, local zone and selected tags support personalization. The operator can access database content.
+* Private storage is optional. Dates, mood and energy generate summaries. Activity text supplies exact-match counts. Notes, comfort and sleep text are available for review. Journal keyword analysis and sharing the last mood with the guide have separate controls.
+* Disabling journal themes stops new counting. Disabling mood context clears guide conversations. Withdrawing private storage deletes check-ins, journal, plans, threads and turns in one transaction. Profile tags, public posts and direct messages are independent.
+* Discovery shares the display name and overlapping selections including goals. Avoid entering sensitive tags. Turning it off stops new discovery but keeps existing relationships. Other members can see group descriptions and joined members can see discussion names and posts. Private reflections are excluded. User messages are visible to the recipient and potentially the operator.
+* Offline means rule execution on your SoulChat server. No external AI call occurs. Help content takes guidance from [WHO suicide prevention information](https://www.who.int/news-room/questions-and-answers/item/suicide). The English keyword check can miss urgent language or flag unrelated content. No human monitors chat.
+* Active records remain until removed, consent is withdrawn where applicable, or the account is deleted. Sessions expire after eight hours and expired records are pruned on login. JSON export contains authored content, including sent messages. Treat downloaded files as sensitive. Deletion cascades through both sides of messages, owned groups and dependent discussion content. Copies held by others and backups are outside the live deletion transaction. No scheduled purge of inactive accounts is implemented.
+
+## India launch review
+
+Review the [MeitY commencement schedule](https://www.meity.gov.in/documents/act-and-policies/enforcement-timeline-for-the-dpdp-act-2025-gDOxUjMtQWa?pageTitle=Enforcement-Timeline-for-the-DPDP-Act-2025.pdf) alongside the [notified DPDP Rules](https://www.meity.gov.in/static/uploads/2025/11/53450e6e5dc0bfa85ebd78686cadad39.pdf). The framework has phased commencement. Verify applicable dates and later amendments for the actual launch. Map each processing purpose to an appropriate basis, provide accessible notices and withdrawal, document consent, handle correction, access, erasure, nomination and grievances, and validate safeguards, processor contracts, breach response, transfer restrictions and retention. Assess child access and parental consent requirements with counsel. An age checkbox alone cannot establish eligibility.
+
+Assess IT Act and intermediary obligations for user content, applicable incident reporting and any additional markets before expansion. Launch audience, operator, hosting region and processing partners remain undecided. No legal compliance determination has been made.

@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>SoulChat Next · A space to reflect</title>
+    <link rel="stylesheet" href="/static/style.css" />
+    <script defer src="/static/app.js"></script>
+  </head>
+  <body>
+    <a class="skip" href="#content">Skip to content</a>
+    <header>
+      <a id="brand" aria-label="SoulChat Next home" href="#home"
+        ><svg
+          aria-hidden="true"
+          viewBox="0 0 44 44"
+          width="39"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+        >
+          <path
+            d="M22 37Q-1 32 4 10Q19 13 22 31Q25 13 40 10Q45 32 22 37ZM14 15Q14 9 22 3Q30 9 30 15M5 37Q22 43 39 37"
+          /></svg
+        >SoulChat <small>Next</small></a
+      >
+      <div id="actions"></div>
+      <button id="theme" aria-label="Switch color theme">◐</button>
+    </header>
+    <div id="layout">
+      <button hidden id="menu" aria-expanded="false" aria-controls="workspace">Menu</button><nav id="workspace" hidden aria-label="Workspace"></nav>
+      <main id="content" tabindex="-1"></main>
+    </div>
+    <div role="status" id="status"></div>
+    <footer>
+      For personal reflection. SoulChat cannot provide medical care or emergency
+      support. <a href="#help">Help & safety</a>
+    </footer>
+  </body>
+</html>
+
+

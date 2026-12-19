@@ -1,0 +1,30 @@
+name: SoulChat verification
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: postgres:17-alpine
+        ports: ['5432:5432']
+        env:
+          POSTGRES_PASSWORD: ephemeral_test_only
+        options: --health-cmd pg_isready --health-interval 5s --health-timeout 5s --health-retries 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+          cache: pip
+      - run: python -m pip install -r requirements-dev.txt
+      - run: ruff check app migrations tests && ruff format --check app migrations tests
+      - run: python -m pytest -q
+      - run: python -m pytest -q
+        env:
+          SOUL_TEST_URL: postgresql+psycopg://postgres:ephemeral_test_only@localhost:5432/postgres
+      - run: python -m playwright install --with-deps chromium
+      - run: python tests/browser.py
+      - run: pip-audit --disable-pip --no-deps -r requirements.txt
+      - run: docker build -t soulchat:ci .
